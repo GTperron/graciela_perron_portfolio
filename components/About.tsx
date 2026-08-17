@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const pillars = [
   {
     key: "01",
@@ -7,9 +9,9 @@ const pillars = [
   },
   {
     key: "02",
-    title: "Mirada de proceso",
+    title: "Visión sistémica",
     description:
-      "Pienso el software como un sistema con entradas, salidas y puntos de control, herencia directa de mi formación en administración.",
+      "Pienso el software de forma integral, conectando de manera lógica el frontend, el backend y la gestión de datos.",
   },
   {
     key: "03",
@@ -23,32 +25,39 @@ export default function About() {
   return (
     <section id="about">
       <div className="wrap">
-        <div className="section-head">
-          <span className="fig">Fig. 04 — Sobre mí</span>
-          <h2>De la administración al código</h2>
-        </div>
-        <div className="about-box ticked">
-          <p>
-            Soy Graciela Perrón. Vengo del mundo de la administración, y esa
-            mirada de proceso, cómo se organizan y se conectan las partes de un
-            sistema, la volqué al desarrollo de software cuando decidí formarme
-            como programadora.
-          </p>
-          <p>
-            Hoy estoy dando mis primeros pasos como desarrolladora full stack y
-            busco activamente sumar experiencia real: cada proyecto es una
-            oportunidad para profundizar en frontend, backend y bases de datos, y
-            para seguir aprendiendo de quienes ya tienen el camino recorrido.
-          </p>
-          <div className="pillars">
-            {pillars.map((pillar) => (
-              <div className="pillar" key={pillar.key}>
-                <div className="k">{pillar.key}</div>
-                <h4>{pillar.title}</h4>
-                <p>{pillar.description}</p>
-              </div>
-            ))}
+        <div className="about-layout">
+          <div className="about-intro">
+            <span className="fig">Sobre mí</span>
+            <h2>Desarrolladora Full Stack</h2>
+            <p>
+              Soy Graciela Perrón, desarrolladora Full Stack junior apasionada por
+              crear soluciones tecnológicas funcionales y bien estructuradas.
+            </p>
+            <p>
+              Hoy busco activamente sumar experiencia real: cada proyecto es una
+              oportunidad para profundizar en frontend, backend y bases de datos,
+              aportando dedicación y ganas de seguir aprendiendo.
+            </p>
           </div>
+          <div className="about-photo ticked">
+            <Image
+              className="about-img"
+              src="/graciela.webp"
+              alt="Graciela Perrón"
+              fill
+              sizes="(max-width: 720px) 100vw, 45vw"
+              priority
+            />
+          </div>
+        </div>
+        <div className="pillars">
+          {pillars.map((pillar) => (
+            <div className="pillar" key={pillar.key}>
+              <div className="k">{pillar.key}</div>
+              <h4>{pillar.title}</h4>
+              <p>{pillar.description}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

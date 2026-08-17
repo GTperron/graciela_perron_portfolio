@@ -3,11 +3,31 @@ export default function Experience() {
     <section id="experience">
       <div className="wrap">
         <div className="section-head">
-          <span className="fig">Fig. 03 — Trayectoria</span>
+          <span className="fig">Experiencia</span>
           <h2>Experiencia y formación</h2>
         </div>
         <div className="split">
           <div>
+            <div className="timeline-item">
+              <div className="when mono">2026 — Presente</div>
+              <h3>
+                Colaboradora en{" "}
+                <a
+                  href="https://www.starttweb.com/"
+                  target="_blank"
+                  rel="noopener"
+                  style={{ color: "var(--teal)", textDecoration: "underline" }}
+                >
+                  StartWeb
+                </a>
+              </h3>
+              <p>
+                Participo en el desarrollo de proyectos de la agencia uruguaya
+                StartWeb, entre ellos Bioestimulación (web corporativa y de
+                cursos para centro de medicina estética) y TallerSmart,
+                aportando en frontend y conexión con bases de datos.
+              </p>
+            </div>
             <div className="timeline-item">
               <div className="when mono">2025 — Presente</div>
               <h3>Desarrolladora Full Stack Junior · Freelance</h3>

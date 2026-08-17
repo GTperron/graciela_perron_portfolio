@@ -2,9 +2,8 @@ const projects = [
   {
     year: "2026",
     title: "mundo_dev",
-    status: "En desarrollo",
     description:
-      "Aplicación full stack construida con React en el frontend y una API en Node.js/Express conectada a MongoDB para la persistencia de datos.",
+      "Página para la comercialización de cursos y contenidos digitales. Aplicación full stack construida con React en el frontend y una API en Node.js/Express conectada a MongoDB para la persistencia de datos.",
     stack: ["React", "Node.js", "Express", "MongoDB"],
   },
   {
@@ -29,7 +28,7 @@ export default function Projects() {
     <section id="projects">
       <div className="wrap">
         <div className="section-head">
-          <span className="fig">Fig. 02 — Proyectos</span>
+          <span className="fig">Proyectos</span>
           <h2>Trabajo reciente</h2>
           <p>
             Proyectos donde apliqué el stack completo, de la interfaz a la base

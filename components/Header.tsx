@@ -6,7 +6,7 @@ export default function Header() {
           <span className="logo-mark">GP</span> Graciela Perrón
         </div>
         <div className="navlinks">
-          <a href="#skills">Skills</a>
+          <a href="#skills">Tecnologías</a>
           <a href="#projects">Proyectos</a>
           <a href="#experience">Experiencia</a>
           <a href="#about">Sobre mí</a>

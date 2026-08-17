@@ -2,7 +2,6 @@ export default function Contact() {
   return (
     <section id="contact">
       <div className="wrap contact-box">
-        <span className="fig">Fig. 05 — Contacto</span>
         <h2>Hablemos de tu próximo proyecto</h2>
         <p>
           Estoy sumando experiencia y disponible para proyectos freelance o

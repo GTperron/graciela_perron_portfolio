@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
@@ -24,6 +24,11 @@ export const metadata: Metadata = {
   title: "Graciela Perrón — Desarrolladora Full Stack",
   description:
     "Portfolio de Graciela Perrón, desarrolladora full stack. Proyectos con React, Angular, Node.js, Java y bases de datos SQL y NoSQL.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({

@@ -2,7 +2,7 @@ const skillGroups = [
   {
     title: "Frontend",
     subtitle: "Interfaces y experiencia de usuario",
-    tags: ["HTML", "JavaScript", "TypeScript", "React", "Angular"],
+    tags: ["HTML", "JavaScript", "TypeScript", "React", "Next.js", "Angular"],
   },
   {
     title: "Backend",
@@ -21,7 +21,7 @@ export default function Skills() {
     <section id="skills">
       <div className="wrap">
         <div className="section-head">
-          <span className="fig">Fig. 01 — Skills</span>
+          <span className="fig">Tecnologías</span>
           <h2>Herramientas de trabajo</h2>
           <p>
             Lo que uso hoy para llevar una idea de la pantalla a un servidor
