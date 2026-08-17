@@ -9,7 +9,7 @@ const projects = [
   {
     year: "2026",
     title: "empresa_cs",
-    status: "En desarrollo",
+    status: "In progress",
     description:
       "Sistema de gestión con frontend en Angular y backend en Java, apoyado en PostgreSQL como base de datos relacional.",
     stack: ["Java", "Angular", "PostgreSQL"],
@@ -28,8 +28,8 @@ export default function Projects() {
     <section id="projects">
       <div className="wrap">
         <div className="section-head">
-          <span className="fig">Proyectos</span>
-          <h2>Trabajo reciente</h2>
+          <span className="fig">Projects</span>
+          <h2>Recent Work</h2>
           <p>
             Proyectos donde apliqué el stack completo, de la interfaz a la base
             de datos.

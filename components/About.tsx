@@ -27,8 +27,8 @@ export default function About() {
       <div className="wrap">
         <div className="about-layout">
           <div className="about-intro">
-            <span className="fig">Sobre mí</span>
-            <h2>Desarrolladora Full Stack</h2>
+            <span className="fig">About</span>
+            <h2>Full Stack Developer</h2>
             <p>
               Soy Graciela Perrón, desarrolladora Full Stack junior apasionada por
               crear soluciones tecnológicas funcionales y bien estructuradas.

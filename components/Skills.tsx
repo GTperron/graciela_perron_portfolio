@@ -10,7 +10,7 @@ const skillGroups = [
     tags: ["Node.js", "Express", "Java"],
   },
   {
-    title: "Bases de datos",
+    title: "Database",
     subtitle: "Modelado y persistencia",
     tags: ["PostgreSQL", "MySQL", "MariaDB", "MongoDB", "Mongoose"],
   },
@@ -21,8 +21,8 @@ export default function Skills() {
     <section id="skills">
       <div className="wrap">
         <div className="section-head">
-          <span className="fig">Tecnologías</span>
-          <h2>Herramientas de trabajo</h2>
+          <span className="fig">Skills</span>
+          <h2>Tools I work with</h2>
           <p>
             Lo que uso hoy para llevar una idea de la pantalla a un servidor
             funcionando.

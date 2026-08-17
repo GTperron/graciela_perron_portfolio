@@ -4,9 +4,9 @@ export default function Contact() {
       <div className="wrap contact-box">
         <h2>Hablemos de tu próximo proyecto</h2>
         <p>
-          Estoy sumando experiencia y disponible para proyectos freelance o
-          posiciones junior en desarrollo full stack. Escribime y te respondo a
-          la brevedad.
+          Estoy sumando experiencia y disponible tanto para posiciones junior en
+          empresas como para proyectos freelance de desarrollo full stack. Estos
+          son mis canales de contacto:
         </p>
         <div className="contact-links">
           <a className="btn btn-primary" href="mailto:gtperron0@gmail.com">

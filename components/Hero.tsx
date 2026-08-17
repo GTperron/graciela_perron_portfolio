@@ -9,7 +9,7 @@ export default function Hero() {
           Graciela Perrón
           <br />
           <span className="hero-role">
-            Desarrolladora <span>Full Stack</span>.
+            Junior <span>Full Stack</span> Developer.
           </span>
         </h1>
         <p className="lead">
@@ -30,7 +30,7 @@ export default function Hero() {
         <div className="specs">
           <div className="spec">
             <div className="num">3</div>
-            <div className="lbl">PROYECTOS ENTREGADOS</div>
+            <div className="lbl">PROJECTS DELIVERED</div>
           </div>
           <div className="spec">
             <div className="num">2</div>
@@ -38,7 +38,7 @@ export default function Hero() {
           </div>
           <div className="spec">
             <div className="num">Front · Back · DB</div>
-            <div className="lbl">STACK COMPLETO</div>
+            <div className="lbl">FULL STACK</div>
           </div>
           <div className="spec">
             <div className="num">100%</div>

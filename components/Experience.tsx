@@ -3,15 +3,15 @@ export default function Experience() {
     <section id="experience">
       <div className="wrap">
         <div className="section-head">
-          <span className="fig">Experiencia</span>
-          <h2>Experiencia y formación</h2>
+          <span className="fig">Experience</span>
+          <h2>Experience &amp; Education</h2>
         </div>
         <div className="split">
           <div>
             <div className="timeline-item">
               <div className="when mono">2026 — Presente</div>
               <h3>
-                Colaboradora en{" "}
+                Contributor at{" "}
                 <a
                   href="https://www.starttweb.com/"
                   target="_blank"
@@ -30,7 +30,7 @@ export default function Experience() {
             </div>
             <div className="timeline-item">
               <div className="when mono">2025 — Presente</div>
-              <h3>Desarrolladora Full Stack Junior · Freelance</h3>
+              <h3>Junior Full Stack Developer · Freelance</h3>
               <p>
                 Desarrollo de proyectos propios y a pedido, trabajando el ciclo
                 completo: interfaz, lógica de servidor y base de datos, con

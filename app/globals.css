@@ -158,6 +158,35 @@ nav {
   color: var(--teal);
 }
 
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-github {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-dim);
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+.nav-github:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.nav-github svg {
+  width: 18px;
+  height: 18px;
+}
+
 @media (max-width: 720px) {
   .navlinks {
     display: none;
