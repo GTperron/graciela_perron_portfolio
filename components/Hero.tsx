@@ -8,7 +8,9 @@ export default function Hero() {
         <h1>
           Graciela Perrón
           <br />
-          Desarrolladora <span>Full Stack</span>.
+          <span className="hero-role">
+            Desarrolladora <span>Full Stack</span>.
+          </span>
         </h1>
         <p className="lead">
           Vengo de la administración y ahora complementando y comenzando en la

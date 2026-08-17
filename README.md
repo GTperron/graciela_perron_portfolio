@@ -2,6 +2,11 @@
 
 Portfolio personal de Graciela Perrón, desarrolladora full stack. Construido con [Next.js](https://nextjs.org/).
 
+## Requisitos
+
+- Node.js **24.18.0** (la versión instalada en tu máquina vía nvm4w)
+- npm 11+
+
 ## Desarrollo local
 
 ```bash
